@@ -8,6 +8,9 @@ Download the zip files and unzip them into the Marie's `Adventure/ModMenu/Mods` 
 
 Some mods will be disabled by default, so you need to go into the Mod Menu to enable them.
 
+## Compatibility
+For now, all mods are fully compatible with all availible mods (including Purplefin's Modpack).
+
 ## Mod List
 
 ### Cumflation Mod
